@@ -6,6 +6,14 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		BCBD5DD72F078A670027BF08 /* Auth in Frameworks */ = {isa = PBXBuildFile; productRef = BCBD5DD62F078A670027BF08 /* Auth */; };
+		BCBD5DD92F078A670027BF08 /* Functions in Frameworks */ = {isa = PBXBuildFile; productRef = BCBD5DD82F078A670027BF08 /* Functions */; };
+		BCBD5DDB2F078A670027BF08 /* PostgREST in Frameworks */ = {isa = PBXBuildFile; productRef = BCBD5DDA2F078A670027BF08 /* PostgREST */; };
+		BCBD5DDD2F078A670027BF08 /* Realtime in Frameworks */ = {isa = PBXBuildFile; productRef = BCBD5DDC2F078A670027BF08 /* Realtime */; };
+		BCBD5DDF2F078A670027BF08 /* Storage in Frameworks */ = {isa = PBXBuildFile; productRef = BCBD5DDE2F078A670027BF08 /* Storage */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		BCBD5DC72F0789E60027BF08 /* supabase-auth.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "supabase-auth.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +31,11 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BCBD5DDB2F078A670027BF08 /* PostgREST in Frameworks */,
+				BCBD5DD92F078A670027BF08 /* Functions in Frameworks */,
+				BCBD5DD72F078A670027BF08 /* Auth in Frameworks */,
+				BCBD5DDF2F078A670027BF08 /* Storage in Frameworks */,
+				BCBD5DDD2F078A670027BF08 /* Realtime in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +78,12 @@
 			);
 			name = "supabase-auth";
 			packageProductDependencies = (
+				BCBD5DE02F078A670027BF08 /* Supabase */,
+				BCBD5DD62F078A670027BF08 /* Auth */,
+				BCBD5DD82F078A670027BF08 /* Functions */,
+				BCBD5DDA2F078A670027BF08 /* PostgREST */,
+				BCBD5DDC2F078A670027BF08 /* Realtime */,
+				BCBD5DDE2F078A670027BF08 /* Storage */,
 			);
 			productName = "supabase-auth";
 			productReference = BCBD5DC72F0789E60027BF08 /* supabase-auth.app */;
@@ -94,6 +113,9 @@
 			);
 			mainGroup = BCBD5DBE2F0789E60027BF08;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				BCBD5DD52F078A670027BF08 /* XCRemoteSwiftPackageReference "supabase-swift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = BCBD5DC82F0789E60027BF08 /* Products */;
 			projectDirPath = "";
@@ -328,6 +350,50 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		BCBD5DD52F078A670027BF08 /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase/supabase-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.5.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		BCBD5DD62F078A670027BF08 /* Auth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BCBD5DD52F078A670027BF08 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Auth;
+		};
+		BCBD5DD82F078A670027BF08 /* Functions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BCBD5DD52F078A670027BF08 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Functions;
+		};
+		BCBD5DDA2F078A670027BF08 /* PostgREST */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BCBD5DD52F078A670027BF08 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = PostgREST;
+		};
+		BCBD5DDC2F078A670027BF08 /* Realtime */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BCBD5DD52F078A670027BF08 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Realtime;
+		};
+		BCBD5DDE2F078A670027BF08 /* Storage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BCBD5DD52F078A670027BF08 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Storage;
+		};
+		BCBD5DE02F078A670027BF08 /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BCBD5DD52F078A670027BF08 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = BCBD5DBF2F0789E60027BF08 /* Project object */;
 }

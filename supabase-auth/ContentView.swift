@@ -8,14 +8,17 @@
 import SwiftUI
 
 struct ContentView: View {
+    @StateObject private var supabase = SupabaseService.shared
+    
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        Group {
+            if supabase.isAuthenticated {
+                DashboardView()
+            } else {
+                AuthView()
+            }
         }
-        .padding()
+        .animation(.easeInOut(duration: 0.3), value: supabase.isAuthenticated)
     }
 }
 
